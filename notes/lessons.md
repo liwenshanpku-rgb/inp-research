@@ -60,5 +60,7 @@
 
 - 住友电工的问答纪要发布时滞不固定(2025-11说明会→12-10；2026-11-12→11-30)，每天先用 curl 列 sumitomoelectric.com/ir/library 里新月份目录的PDF，比按'约一个月'等更早读到。说明会资料里的柱状图数值 pdftotext 读不出，要 pdftoppm 渲染成图片目测，证据里标'图上目测'并降为 medium。(TH1，2026-12-01，E0230–E0236)
 
+- 芯片面积这类'公司不在财报里说'的物理参数，去厂商的裸芯片数据表找(coherent.com/resources/datasheet/networking/*.pdf 可直接 curl，'Chip Dimensions'表)；表里单位常误印为mm，按量级判断为µm并在证据里注明；数据表无发布日期时用 pdfinfo 的 CreationDate 作 source_date。三菱技报、Lumentum/博通产品页不给尺寸。(TH1，2026-12-02，E0237–E0239)
+
 ## 已推翻
 （暂无）
