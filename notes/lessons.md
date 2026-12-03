@@ -62,5 +62,7 @@
 
 - 芯片面积这类'公司不在财报里说'的物理参数，去厂商的裸芯片数据表找(coherent.com/resources/datasheet/networking/*.pdf 可直接 curl，'Chip Dimensions'表)；表里单位常误印为mm，按量级判断为µm并在证据里注明；数据表无发布日期时用 pdfinfo 的 CreationDate 作 source_date。三菱技报、Lumentum/博通产品页不给尺寸。(TH1，2026-12-02，E0237–E0239)
 
+- 美股电话会全文：Motley Fool(fool.com/earnings/call-transcripts/YYYY/MM/DD/...)不是每家都有(Lumentum FY27Q1缺)；TradingKey(tradingkey.com/news/transcripts/)常有全文，Nasdaq转载页常503。转载转录在证据里记 primary + confidence medium，并注明未对照官方音频。中国模块厂记录表巨潮原文难直取时，同花顺会整段引原文，记 secondary。(TH1，2026-12-03，E0240–E0243)
+
 ## 已推翻
 （暂无）
