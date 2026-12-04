@@ -64,5 +64,7 @@
 
 - 美股电话会全文：Motley Fool(fool.com/earnings/call-transcripts/YYYY/MM/DD/...)不是每家都有(Lumentum FY27Q1缺)；TradingKey(tradingkey.com/news/transcripts/)常有全文，Nasdaq转载页常503。转载转录在证据里记 primary + confidence medium，并注明未对照官方音频。中国模块厂记录表巨潮原文难直取时，同花顺会整段引原文，记 secondary。(TH1，2026-12-03，E0240–E0243)
 
+- 要分清芯片良率损失里衬底占多少，用买家给的'每片良品颗数'×芯片面积÷整片面积，算出良品面积占比，再拿衬底EPD做泊松上界Y=exp(-EPD×芯片面积)(假设每个位错都致命)。上界远高于观察值，就说明损失主要在芯片层。芯片越大，衬底EPD的门槛越高。(TH1，2026-12-04，E0183, E0126, E0237)
+
 ## 已推翻
 （暂无）
