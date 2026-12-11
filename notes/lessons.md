@@ -76,5 +76,7 @@
 - 券商会议的全文转录：Seeking Alpha返回403，Investing.com的'X at Y conference'文章常附机器转录全文，可读到原话(TH1，2026-12-09 AXT UBS大会，E0276–E0281)。搜索结果里的二手说法(如'Lumentum 7年长约')要回到一手核对，今天这一条核对后不存在。
 - 用买家财报检验'超额锁量'，先算被检验材料在买家成本里占多大：InP衬底在Coherent、Lumentum的原材料和采购承诺里只占零头(AXT 2027年全部长约约1.96亿美元，Coherent一家承诺118亿)，买家的库存和承诺科目对它没有分辨力。要用'原材料÷当季销货成本'来看相对囤积，绝对额会随产出涨。Lumentum 10-Q每季都给采购义务和1年以上的部分；Coherent只在10-K里给一个总数。台湾公开资讯观测站(doc.twse.com.tw、mops)对本环境拒绝访问。(TH1，2026-12-10，E0282–E0288)
 
+- '激光器短缺'要按材料拆：主流泵浦激光器(EDFA)基于GaAs，只有拉曼泵浦基于InP(Coherent 10-K研发重点表)。系统厂(Ciena)说'泵浦激光器受限'时，不能直接算作InP证据。gloom.sh 的转录页 curl 可取全文(AVGO q4-2026、CIEN q4-2026、MRVL q3-2027)，URL 格式 gloom.sh/stocks/<代码>/transcripts/q<季>-<财年>；StockAnalysis 当天返回 Cloudflare 验证页。(TH1，2026-12-11，E0289–E0291)
+
 ## 已推翻
 （暂无）
