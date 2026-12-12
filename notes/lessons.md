@@ -78,5 +78,7 @@
 
 - '激光器短缺'要按材料拆：主流泵浦激光器(EDFA)基于GaAs，只有拉曼泵浦基于InP(Coherent 10-K研发重点表)。系统厂(Ciena)说'泵浦激光器受限'时，不能直接算作InP证据。gloom.sh 的转录页 curl 可取全文(AVGO q4-2026、CIEN q4-2026、MRVL q3-2027)，URL 格式 gloom.sh/stocks/<代码>/transcripts/q<季>-<财年>；StockAnalysis 当天返回 Cloudflare 验证页。(TH1，2026-12-11，E0289–E0291)
 
+- 判断别人点名的'约束'是物理瓶颈还是周期性缺口，看三件事：供给方是不是先前主动缩过产(京瓷'电信下行时缩减了产能')、厂房和设备是不是已能买到、第二供应商满产时有没有涨价和预收款(中瓷电子毛利率降、合同负债降)。三项都是'能'，就是钱能买到的缺口。京瓷IR资料：global.kyocera.com/ir/pdf/FY<年>_<季>Q_transcript_e.pdf(电话会英文纪要)，事业战略说明会在 ir/library/pdf/ir-day/FY27_BusinessStrategy_e.pdf，curl+pdftotext可读，份额是公司自估。(TH1，2026-12-12，E0293–E0299)
+
 ## 已推翻
 （暂无）
