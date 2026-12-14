@@ -81,6 +81,7 @@
 - 判断别人点名的'约束'是物理瓶颈还是周期性缺口，看三件事：供给方是不是先前主动缩过产(京瓷'电信下行时缩减了产能')、厂房和设备是不是已能买到、第二供应商满产时有没有涨价和预收款(中瓷电子毛利率降、合同负债降)。三项都是'能'，就是钱能买到的缺口。京瓷IR资料：global.kyocera.com/ir/pdf/FY<年>_<季>Q_transcript_e.pdf(电话会英文纪要)，事业战略说明会在 ir/library/pdf/ir-day/FY27_BusinessStrategy_e.pdf，curl+pdftotext可读，份额是公司自估。(TH1，2026-12-12，E0293–E0299)
 
 - 产品的'材料归属'(GaAs还是InP)年报和电话会通常不写，去厂商旧新闻稿找：产品发布稿常顺口说出'基于砷化镓核心芯片'(Lumentum 2019 980nm泵浦)。系统厂10-K可以先下载去标签后对关键词计数(pump/indium/ceramic)，计数为0就说明电话会的点名没进正式文件。gloom.sh转录URL的代码要用小写(大写会308跳转，curl要加-L)。(TH1，2026-12-13，E0300, E0303)
+- 检验扩产兑现，用公司决算资料里的'销量增长率/销量指数'页，比新闻稿的产能倍数硬：JX新闻稿四轮倍数一路加到7–10倍，同期决算资料显示FY2025销量计划因'生产效率'从156下调到127，FY2026只+13%。日本公司英文决算资料可在 www2.infomart.co.jp 和 Yahoo 的 disclosure 镜像(finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/<日期>/...)下载，JPX原站403；pdftotext -layout 后图表数字会错位，要用 -bbox 按坐标核对栏位。(TH1，2026-12-14，E0306–E0309；E0033乱码误读被取代)
 
 ## 已推翻
 （暂无）
