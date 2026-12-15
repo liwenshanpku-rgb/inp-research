@@ -83,5 +83,7 @@
 - 产品的'材料归属'(GaAs还是InP)年报和电话会通常不写，去厂商旧新闻稿找：产品发布稿常顺口说出'基于砷化镓核心芯片'(Lumentum 2019 980nm泵浦)。系统厂10-K可以先下载去标签后对关键词计数(pump/indium/ceramic)，计数为0就说明电话会的点名没进正式文件。gloom.sh转录URL的代码要用小写(大写会308跳转，curl要加-L)。(TH1，2026-12-13，E0300, E0303)
 - 检验扩产兑现，用公司决算资料里的'销量增长率/销量指数'页，比新闻稿的产能倍数硬：JX新闻稿四轮倍数一路加到7–10倍，同期决算资料显示FY2025销量计划因'生产效率'从156下调到127，FY2026只+13%。日本公司英文决算资料可在 www2.infomart.co.jp 和 Yahoo 的 disclosure 镜像(finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/<日期>/...)下载，JPX原站403；pdftotext -layout 后图表数字会错位，要用 -bbox 按坐标核对栏位。(TH1，2026-12-14，E0306–E0309；E0033乱码误读被取代)
 
+- 读'销量下调'前先对照同一份资料的设备投产时间表：JX FY2025下调约19%看起来像'扩产兑现失败'，但5月资料的能力增强表显示那一年根本没有新设备投产，下调的是既有设施效率假设。兑现率要分'效率'和'新产能'两类记。TDnet决算PDF还可以从 assets.minkabu.jp/news/article_media_content/urn%3Anewsml%3Atdnet.info%3A<文档号>/<文档号>.pdf 取。(TH1，2026-12-14→12-15，E0307, E0311, E0313)
+
 ## 已推翻
 （暂无）
