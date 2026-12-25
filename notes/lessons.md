@@ -76,6 +76,7 @@
 - Nature/Springer期刊页会跳转登录、WebFetch读不到；Europe PMC REST(webservices/rest/search?query=DOI:…&resultType=core)能直接拿到摘要。另外，'X能替代InP'这类说法要先看演示的是什么器件：Fraunhofer的InP-on-GaAs只演示了光伏，不是激光器。(TH1，2026-12-22，E0350, E0352)
 
 - 中国专利一手全文：Google Patents 的 xhr/query 接口(patents.google.com/xhr/query?url=<urlencode('q=(磷化铟)&assignee=<申请人>&num=100')>)curl 可列出申请人的全部申请(含日期)；单篇页 /patent/<号>/zh 去标签后能全文检索。实施例结果表常是图片：页面里的 patentimages…/<号>.pdf 可以 curl，用 pdftoppm 渲染该页后再读。连续请求约 10 次后会返回'automated queries'验证页，要放慢。看'当前权利人'能查出技术归属(先导→先锐)。中国厂的专利实施例会同时给 EPD 和成晶率，这是公司从不在公告里说的数。(TH1，2026-12-24，E0361–E0365)
+- 衬底厂公开的产品规格表(FCM官网表格视图、先导英文PDF)按掺杂和用途给EPD档位，是'激光级门槛'最直接的一手读数；搜索引擎的AI摘要会把规格表的列串位(把先导Zn掺p型的≤500说成S掺n型)，要下载原表核对。判断'EPD高是否构成拒收'，找把EPD当自变量、把破片率当因变量的专利实施例表(住友US11456363表1–22，Google Patents全文页的文字版可直接读出表格)。(TH1，2026-12-25，E0366–E0368)
 
 ## 已推翻
 （暂无）
