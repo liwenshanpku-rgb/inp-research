@@ -77,6 +77,7 @@
 
 - 中国专利一手全文：Google Patents 的 xhr/query 接口(patents.google.com/xhr/query?url=<urlencode('q=(磷化铟)&assignee=<申请人>&num=100')>)curl 可列出申请人的全部申请(含日期)；单篇页 /patent/<号>/zh 去标签后能全文检索。实施例结果表常是图片：页面里的 patentimages…/<号>.pdf 可以 curl，用 pdftoppm 渲染该页后再读。连续请求约 10 次后会返回'automated queries'验证页，要放慢。看'当前权利人'能查出技术归属(先导→先锐)。中国厂的专利实施例会同时给 EPD 和成晶率，这是公司从不在公告里说的数。(TH1，2026-12-24，E0361–E0365)
 - 衬底厂公开的产品规格表(FCM官网表格视图、先导英文PDF)按掺杂和用途给EPD档位，是'激光级门槛'最直接的一手读数；搜索引擎的AI摘要会把规格表的列串位(把先导Zn掺p型的≤500说成S掺n型)，要下载原表核对。判断'EPD高是否构成拒收'，找把EPD当自变量、把破片率当因变量的专利实施例表(住友US11456363表1–22，Google Patents全文页的文字版可直接读出表格)。(TH1，2026-12-25，E0366–E0368)
+- 老论文(1980年代APL/JAP/EL)的摘要：出版社页面常403或503，OpenAlex API(api.openalex.org/works/doi:<DOI>，abstract_inverted_index 按位置还原)和 Crossref API 能拿到摘要和准确出版日期；Crossref 连续请求会限流。JJAP综述PDF(iopscience.iop.org/article/<DOI>/pdf)curl可下全文。'X对器件寿命有无影响'先找该领域的长期综述(Ueda 2010)，再回到它引用的原始论文摘要。(TH1，2026-12-26，E0370–E0375)
 
 ## 已推翻
 （暂无）
