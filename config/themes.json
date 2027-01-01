@@ -5,8 +5,8 @@
       "id": "TH1",
       "name": "AI数据中心光互连 / 磷化铟(InP)",
       "dir": "themes/TH1_inp",
-      "stage": 1,
-      "stage_started": "2026-10-29",
+      "stage": 2,
+      "stage_started": "2026-12-31",
       "scope": "从800G/1.6T光模块往上拆：激光器芯片(EML/CW/DFB) → InP外延 → InP衬底 → 高纯原料(铟、红磷)/长晶设备；也要看硅光、薄膜铌酸锂等替代路线在链条中的位置"
     }
   ],
