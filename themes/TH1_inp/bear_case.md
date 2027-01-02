@@ -3,7 +3,20 @@
 每个角色单独运行、单独记录：最强反证（证据id）→ 能否驳倒 → 未闭合的证伪点。
 
 ## 1. 技术替代
-（阶段2开始后填写）
+### 第1次(2027-01-02，主题：GaAs VCSEL/MicroLED 绕开InP，重点在scale-up)
+- **最强反证(空头全力版)**：InP的增量故事押在scale-up上，而scale-up恰好是VCSEL最有可能绕开InP的地方。
+  - 距离短(机柜内到相邻机柜，铜在100G SerDes下约5米，E0416)，多模VCSEL够用；Broadcom 3.2T VCSEL NPO约1pJ/bit，自称硅光5–10pJ/bit(E0416)。
+  - 三家InP大厂自己在铺VCSEL后路：Lumentum把1060nm VCSEL阵列定位为'硅光和InP激光器架构的独立供应链替代'(E0415)；Coherent说VCSEL NPO约2028年初进scale-up，且'PhotonLink的采用主要由scale-up驱动'(E0413)；Broadcom推VCSEL NPO(E0416)。
+  - 供给不对称就是替代的动机：Coherent一年出货>7亿颗数据中心VCSEL、可年产>10亿颗VCSEL阵列，而InP'一直是约束'、自用都不够(E0414)。InP越紧，客户越有动力在短距把它设计掉。
+  - 远端还有无激光路线：MicroLED(Avicena，10Gb/s/通道，E0420)。
+  - 结论：TrendForce 2031年40.7亿颗CW(E0393)里属于NPO/CPO scale-up的那部分，可能被GaAs拿走。
+- **能不能驳倒**：**部分驳得倒**。
+  - 时间上：Coherent明确说scale-up的初期部署是InP高功率CW(400mW，E0413)；VCSEL NPO约2028年初，MicroLED量产单通道只有约3Gbps(E0419)、无量产时间(E0420)。2027–2028年的需求不受影响。
+  - 基准需求不依赖scale-up：LightCounting基准只假设2030–31年10–15% scale-up迁到NPO/CPO(E0100)，且其scale-up是上行风险(E0417)。所以VCSEL赢scale-up，打掉的是TrendForce高情形的上行部分，不是基准(E0421，推断)。
+  - 可插拔短距的方向相反：800G以上约100m正从VCSEL改用EML(三菱，E0228)，英伟达800G从SR8转DR8(E0417)。
+  - 反方向线索：OCI MSA GEN1是4波长WDM(E0418)，多波长是InP DFB擅长的(E0419)，但规范公告没写光源，不能据此下结论。
+- **驳不倒的部分(未闭合)**：**2028–2030年scale-up光学里VCSEL/MicroLED与InP CW的份额**。这是TrendForce与LightCounting远端分歧(3.3倍，E0396)的主要来源之一。检验点：英伟达Feynman/NVLink CPO光源披露(GTC 2027-03)、OCI MSA v1.0规范原文的光纤类型与光源、Coherent/Broadcom/Lumentum 2027H2–2028 VCSEL NPO首个量产客户。
+- **本次没做的**：硅光/CPO把每比特InP面积降多少(Q6已有阶段1结论：颗数降4倍、面积降0–50%)；InPoSi/异质集成(Q63、Q64)；薄膜铌酸锂(仍需InP CW光源)。留给第2次。
 
 ## 2. 产能释放
 （阶段2开始后填写）
@@ -146,3 +159,5 @@
 - 2026-12-31 产能释放：Vital衢州300万片/年InP目前只有备案、无环评、无上市平台认领(E0398–E0401)。它若在2027年出现环评公示且写明InP 300万片(4–6英寸)和炉台数，悬崖条件句的'中国二线兑现'一半就有了法定基础；检验点：衢州市生态环境局智造新城分局环评公示、先导两家上市公司公告。
 
 - 2027-01-01 估值透支(AXTI，第1次)：'价格计入永久短缺'已被价格本身否定(峰值溢价回吐约3/4，剔除净现金后约10–14倍年化营业利润，E0408–E0412)。未闭合的是**毛利率持续性**：毛利率回到22%时现价约52倍营业利润(E0411)。检验点：AXT 2026Q4/2027Q1毛利率(2027-02、2027-05)、AXT是否下调价格或配额措辞、通美引资交割与少数股权比例。
+
+- 2027-01-02 技术替代(第1次)：scale-up光源之争。VCSEL NPO(Broadcom 3.2T、Lumentum 1060nm、Coherent约2028年初)和MicroLED都瞄准scale-up，Lumentum公开称VCSEL是'InP的独立供应链替代'(E0413–E0420)。初期scale-up用InP CW，2027–2028年基准需求不受影响；未闭合的是2028–2030年scale-up里GaAs与InP的份额，它决定TrendForce高情形能否成立(E0421)。检验点：GTC 2027光源披露、OCI MSA v1.0原文、首个VCSEL NPO量产客户。
